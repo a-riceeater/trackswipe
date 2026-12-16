@@ -6,6 +6,23 @@
     <description>TrackEdge updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.3</title>
+      <pubDate>Wed, 16 Dec 2026 20:02:45 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Version 1.1.3</h2>
+<ul>
+<li><b>Sleep and Lock Fixes</b>: Trackpad gestures and the indicator keep working after your Mac sleeps, locks or sits idle for a while.</li>
+<li><b>Spotify Connect</b>: The indicator now shows the song when playing on another device, even if Spotify is slow to report it.</li>
+<li>The indicator always appears on the Space you&#x27;re using.</li>
+<li>Trackpads no longer stop responding after reconnecting many times.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/a-riceeater/trackswipe/releases/download/1.1.3/TrackEdge-1.1.3.zip" length="2447564" type="application/octet-stream" sparkle:edSignature="nrLLozQFQiGEJ2+2fd/JYMBUT28rGpJb9XZhCrPzXTnbgLO0rvgOyJmrC55SWFPlUuCqBAmoTgsnYj6jOSgUDA=="/>
+    </item>
+    <item>
       <title>Version 1.1.2</title>
       <pubDate>Thu, 05 Nov 2026 07:05:57 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
